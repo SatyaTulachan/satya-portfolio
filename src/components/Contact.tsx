@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { SITE } from '@/data/content';
+import { SITE, NAV } from '@/data/content';
 import Doodle from './Doodle';
 
 export default function Contact() {
@@ -27,7 +27,6 @@ export default function Contact() {
     <section id="contact">
       <Doodle name="astronaut" depth={0.4} drift />
       <div className="w contact">
-        <span className="label" data-reveal style={{ display: 'block', marginBottom: 18 }}>05 — Contact</span>
         <h2 data-reveal>Have something in mind? Let’s talk.</h2>
         <p data-reveal>I’m looking for opportunities and always happy to talk about what you’re building.</p>
         <div data-reveal>
@@ -51,13 +50,38 @@ export default function Contact() {
             say hello
           </span>
         </div>
-        <div className="socials" data-reveal>
-          <a className="link" href={SITE.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a className="link" href={SITE.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        </div>
-        <footer>
-          <span className="label">Satya Tulachan · {new Date().getFullYear()}</span>
-          <span className="label">Kathmandu · 27°42’ N</span>
+        <footer className="site-footer">
+          <div className="foot-grid">
+            <div>
+              <p className="foot-name">Satya Tulachan</p>
+              <p className="foot-tag">
+                Full stack developer and IT student in Kathmandu, Nepal. Building web apps with React, Spring Boot and MySQL.
+                Open to internship opportunities.
+              </p>
+            </div>
+            <div role="navigation" aria-label="Footer navigation">
+              <span className="label foot-head">Explore</span>
+              <ul>
+                {NAV.map((n) => (
+                  <li key={n.href}><a href={n.href}>{n.label}</a></li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <span className="label foot-head">Connect</span>
+              <ul>
+                <li><a href={SITE.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                <li><a href={SITE.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                <li><a href={SITE.cv} target="_blank" rel="noopener noreferrer">Download CV ↗</a></li>
+              </ul>
+            </div>
+          </div>
+          <div className="foot-bottom">
+            <span className="label">© {new Date().getFullYear()} Satya Tulachan </span>
+            <span className="label">
+              Built with Next.js, React and TypeScript · <a href="#main">Back to top ↑</a>
+            </span>
+          </div>
         </footer>
       </div>
     </section>

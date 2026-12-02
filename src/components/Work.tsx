@@ -7,7 +7,6 @@ export default function Work() {
       <Doodle name="debris" depth={0.25} drift />
       <div className="w">
         <header className="sec-h" data-reveal>
-          <span className="label">02 — Work</span>
           <h2>Things I’ve built.</h2>
         </header>
         <ol className="projects">

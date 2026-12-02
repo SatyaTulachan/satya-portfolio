@@ -16,7 +16,7 @@ section > .w { position: relative; z-index: 1; }   // all copy sits above the st
   .dp { display: block; will-change: transform; }
   img { width: 100%; height: auto; -webkit-user-drag: none; }
   // dark-on-dark pieces get a faint warm rim so their silhouette reads against the page
-  &.glow img { filter: drop-shadow(0 0 1px rgba(235, 230, 220, 0.4)) drop-shadow(0 0 26px rgba(224, 134, 90, 0.14)); }
+  &.glow img { filter: drop-shadow(0 0 1px rgba(235, 230, 220, 0.4)) drop-shadow(0 0 26px rgba(94, 196, 182, 0.14)); }
   &.drift img { animation: drift var(--t, 11s) ease-in-out var(--d, 0s) infinite alternate; }
 }
 @keyframes drift {

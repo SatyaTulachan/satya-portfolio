@@ -7,7 +7,7 @@ export default function Skills() {
       <Doodle name="crystal" depth={0.5} glow />
       <div className="w">
         <header className="sec-h" data-reveal>
-          <span className="label">03 — Skills</span>
+          
           <h2>What I work with.</h2>
         </header>
         <dl className="skills" data-reveal>

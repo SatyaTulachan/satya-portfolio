@@ -213,7 +213,7 @@ export class RunnerGame {
       cx.fillRect(x + 26, gnd + 18, 8, 1.5);
     }
     const fr = Math.floor(this.dist / 36) % 2;
-    cx.fillStyle = '#e0865a';
+    cx.fillStyle = '#ff0000';
     for (const o of this.obstacles) {
       if (o.t === 'b') for (let k = 0; k < o.n!; k++) this.spr(SPR.bug, o.x + k * (8 * o.s! + 4), o.y, o.s!);
       else this.spr(fr ? SPR.flyA : SPR.flyB, o.x, o.y, 4);

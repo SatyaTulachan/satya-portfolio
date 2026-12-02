@@ -93,7 +93,6 @@ export default function Playroom() {
       <div className="w">
         <div className="playbox" data-reveal>
           <div>
-            <div className="label">04 — Take a break</div>
             <h2>Run. Jump. Duck.</h2>
             <p>A little endless runner in the spirit of the Chrome dino. Jump the bugs, duck the flying ones, and keep going as it speeds up.</p>
             <p>Your best score is saved in this browser.</p>

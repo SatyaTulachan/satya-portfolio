@@ -4,5 +4,18 @@
 .email { font: 400 clamp(1.3rem, 3.6vw, 2.4rem) var(--serif); color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--accent); padding: 0 0 6px; cursor: pointer; display: inline-flex; align-items: baseline; gap: 16px; text-align: left; word-break: break-all; transition: color 0.2s; &:hover { color: var(--accent); } }
 .contact-note { position: absolute; left: calc(100% + 14px); top: 4px; white-space: nowrap; svg { transform: scaleY(-1) rotate(10deg); } }
 .socials { display: flex; gap: 28px; margin-top: 34px; }
-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: clamp(70px, 10vw, 130px); padding-top: 22px; border-top: 1px solid var(--line); }
+footer.site-footer {
+  display: block; margin-top: clamp(70px, 10vw, 130px); padding-top: 40px; border-top: 1px solid var(--line);
+  .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; }
+  .foot-name { font: 400 1.4rem var(--serif); color: var(--ink); margin: 0 0 10px; }
+  .foot-tag { font-size: 0.95rem; max-width: 36ch; margin: 0; }
+  .foot-head { display: block; margin-bottom: 14px; text-transform: uppercase; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 0.95rem; }
+  a { color: var(--mute); transition: color 0.2s; &:hover { color: var(--accent); } }
+  .foot-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; margin-top: 40px; padding: 20px 0 8px; border-top: 1px solid var(--line); }
+}
+@media (max-width: 760px) {
+  footer.site-footer .foot-grid { grid-template-columns: 1fr 1fr; }
+  footer.site-footer .foot-grid > div:first-child { grid-column: 1 / -1; }
+}
 @media (max-width: 1000px) { .contact-note { display: none; } }

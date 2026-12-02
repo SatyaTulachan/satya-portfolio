@@ -61,8 +61,7 @@ export default function Hero() {
             Hi, I’m Satya. I build reliable software, <em>front to back.</em>
           </motion.h1>
           <motion.p variants={rise}>
-            I’m a full stack developer working with React, Spring Boot and MySQL. I’m now adding the MERN stack and cloud
-            deployment, and I like owning a feature from the UI all the way to the database.
+              I'm an aspiring full stack developer working with React, Spring Boot, Node.js/Express, and SQL and NoSQL databases. I also care about how sites get found, so I build with SEO in mind, from page speed and clean structure to content that ranks.
           </motion.p>
           <motion.div variants={rise} className="actions">
             <a className="link" href="#work">See my work</a>
