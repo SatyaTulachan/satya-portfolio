@@ -6,7 +6,7 @@ export const SITE = {
   email: 'tulachansatya26@gmail.com',
   github: 'https://github.com/SatyaTulachan',
   linkedin: 'https://www.linkedin.com/in/satya-tulachan-a119831a1/',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://YOUR-DOMAIN.com',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.satyatulachan.com.np',
 };
 
 export const NAV = [
@@ -34,11 +34,22 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    title: 'Restaurant Management System',
-    kind: 'React · Spring Boot · MySQL',
-    desc: 'A full stack app for Sundhara Thakali Chulho: a React frontend on Spring Boot REST APIs with CRUD, validation and global exception handling. Transactions make order creation, totals and table status succeed or fail together. A GitHub Actions pipeline runs backend tests against a MySQL service container on every push, and Docker Compose ships with a runbook.',
-    tags: ['JPA / Hibernate', 'Docker Compose', 'GitHub Actions'],
-    links: [{ label: 'Code on GitHub', href: 'https://github.com/SatyaTulachan/Restaurant' }],
+  title: 'Restaurant Management System',
+  kind: 'React · Spring Boot · MySQL / TiDB',
+  desc: 'A full stack system for Sundhara Thakali Chulho with table management, a kitchen board, billing and an admin dashboard, built on a Spring Boot REST API and a React frontend backed by MySQL. Partial payments and cancellations keep order history, and sales reports count only money collected using SQL aggregate queries. Row locking (SELECT ... FOR UPDATE), transactions and idempotency keys prevent double charges. Session-based login with BCrypt enforces admin and staff roles on the server, with an audit trail of every order change. 8 JUnit and Mockito tests cover payments, retries and cancellations. It runs on Docker Compose and nginx, with CI on GitHub Actions, and is deployed on Render with a cloud database (TiDB).',
+  tags: ['JPA / Hibernate', 'Docker Compose', 'GitHub Actions', 'Render'],
+  links: [
+    { label: 'Live demo', href: 'https://restaurant-frontend-0u9i.onrender.com/dashboard' },
+    { label: 'Code on GitHub', href: 'https://github.com/SatyaTulachan/Restaurant' },
+    { label: 'Demo video', href: 'https://youtu.be/H9zmwd0fLao' },
+  ],
+  },
+  {
+  title: 'Personal Portfolio Website',
+  kind: 'Next.js · React · TypeScript',
+  desc: 'The site you are on. Built with Next.js 15 (App Router), React 19, TypeScript and SCSS. It uses Lenis smooth scrolling, GSAP scroll animations, Framer Motion transitions, a Three.js shader that dissolves the portrait, and a small browser game. It also has SEO groundwork: page metadata, canonical tag, Open Graph and Twitter cards, JSON-LD schema, a generated sitemap and robots.txt, and self-hosted fonts.',
+  tags: ['Next.js 15', 'TypeScript', 'GSAP', 'Three.js'],
+  links: [{ label: 'Live site', href: 'https://www.satyatulachan.com.np/' }],
   },
   {
     title: 'YECCU E-Commerce Platform',

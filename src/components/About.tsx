@@ -13,11 +13,11 @@ export default function About() {
         <div className="about-body">
           <div data-reveal>
             <p>
-              I’m an IT undergraduate at Techspire College with hands-on full stack experience: React frontends, REST APIs in
-              Spring Boot and Flask, and relational databases in MySQL and PostgreSQL. I ship with Docker Compose and GitHub
-              Actions, and I’ve kept teams disciplined and united across 20+ group projects.
+              Motivated Computing student at College for Professional Studies, Kathmandu, with hands-on experience building web
+              applications using Java (Spring Boot), Python (Flask), React, and MySQL. Strong foundation in software development
+              with a focus on writing clean, maintainable code and delivering functional, user-friendly solutions. Works well in
+              team environments and is eager to grow as a software developer.
             </p>
-            <p>I’m looking for a full stack developer role where I can own features from UI to database, while I keep growing in cloud deployment.</p>
           </div>
           <dl className="facts" data-reveal>
             {FACTS.map((f) => (
