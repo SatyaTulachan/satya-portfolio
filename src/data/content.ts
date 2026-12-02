@@ -4,7 +4,7 @@ export const SITE = {
   description:
     'Satya Tulachan, Full Stack Developer in Kathmandu. React, Spring Boot, MySQL, Docker, CI with GitHub Actions and AI integration. Learning the MERN stack.',
   email: 'tulachansatya26@gmail.com',
-  cv: 'public/Satya_Tulachan_CV.pdf',
+  cv: '/Satya_Tulachan_CV.pdf',
   github: 'https://github.com/SatyaTulachan',
   linkedin: 'https://www.linkedin.com/in/satya-tulachan-a119831a1/',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.satyatulachan.com.np',
